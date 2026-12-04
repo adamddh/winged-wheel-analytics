@@ -10,13 +10,13 @@ Raw payloads exactly as ingested (replayable source of truth).
 
 Raw MoneyPuck shot-level CSVs (moneypuck.com/data.htm), all text.
 
-~156,517 rows
+~157,522 rows
 
 ### `bronze.nhl_pbp`
 
 Raw play-by-play payloads from api-web.nhle.com/v1/gamecenter/{id}/play-by-play.
 
-~3,071 rows
+~3,083 rows
 
 ### `bronze.nhl_rosters`
 
@@ -34,7 +34,7 @@ Raw weekly schedule payloads from api-web.nhle.com/v1/schedule/{date}.
 
 Raw shift charts from api.nhle.com/stats/rest/en/shiftcharts (focus team games).
 
-~109 rows
+~110 rows
 
 ## silver
 
@@ -44,7 +44,7 @@ Cleaned, typed, deduplicated entities.
 
 Players dressed per game (from play-by-play rosterSpots). Source of games played.
 
-~122,831 rows
+~123,311 rows
 
 | column | type | description |
 |---|---|---|
@@ -84,7 +84,7 @@ Regular-season games (scheduled and completed), deduplicated on game_id. game_st
 
 MoneyPuck unblocked shot attempts with their public xG (mp_xg), regular season only.
 
-~148,967 rows
+~149,711 rows
 
 | column | type | description |
 |---|---|---|
@@ -105,7 +105,7 @@ MoneyPuck unblocked shot attempts with their public xG (mp_xg), regular season o
 
 Player dimension: latest known name, position and number per player_id.
 
-~1,275 rows
+~1,276 rows
 
 | column | type | description |
 |---|---|---|
@@ -121,7 +121,7 @@ Player dimension: latest known name, position and number per player_id.
 
 Play-by-play events, one row per (game_id, event_id). game_seconds counts from opening faceoff.
 
-~976,663 rows
+~980,412 rows
 
 | column | type | description |
 |---|---|---|
@@ -152,7 +152,7 @@ Play-by-play events, one row per (game_id, event_id). game_seconds counts from o
 
 Official team rosters per season (focus team), latest fetch wins.
 
-~40 rows
+~39 rows
 
 | column | type | description |
 |---|---|---|
@@ -170,7 +170,7 @@ Official team rosters per season (focus team), latest fetch wins.
 
 Player shifts from official shift charts; [start_seconds, end_seconds] in game time, overlapping duplicates merged.
 
-~82,467 rows
+~83,182 rows
 
 | column | type | description |
 |---|---|---|
@@ -239,7 +239,7 @@ Player-card rows for the configured focus players, held-out and current season (
 
 Skater season stats: scoring, individual xG (ixg), and where shift data exists, TOI and 5v5 on-ice xG for/against.
 
-~2,660 rows
+~2,662 rows
 
 | column | type | description |
 |---|---|---|
@@ -275,7 +275,7 @@ Skater season stats: scoring, individual xG (ixg), and where shift data exists, 
 
 Model xG per scored shot (see models/xg_model.json).
 
-~259,298 rows
+~260,293 rows
 
 | column | type | description |
 |---|---|---|
@@ -286,7 +286,7 @@ Model xG per scored shot (see models/xg_model.json).
 
 Unblocked shot attempts with xG features. Coordinates normalized so the shooter attacks the net at (89, 0).
 
-~261,580 rows
+~262,586 rows
 
 | column | type | description |
 |---|---|---|
@@ -321,7 +321,7 @@ Unblocked shot attempts with xG features. Coordinates normalized so the shooter 
 
 gold.shots joined to model xG (non-empty-net, located shots only) plus team, opponent and shooter names.
 
-~259,298 rows
+~260,293 rows
 
 | column | type | description |
 |---|---|---|
@@ -361,7 +361,7 @@ gold.shots joined to model xG (non-empty-net, located shots only) plus team, opp
 
 Per team, game and strength (5v5/PP/SH/other from that team's bench): unblocked shots, xG and goals for/against.
 
-~23,260 rows
+~23,350 rows
 
 | column | type | description |
 |---|---|---|
@@ -383,7 +383,7 @@ Per team, game and strength (5v5/PP/SH/other from that team's bench): unblocked 
 
 One row per team per completed game: result, scoreboard, and xG/goals for and against (all situations and 5v5).
 
-~6,142 rows
+~6,166 rows
 
 | column | type | description |
 |---|---|---|
@@ -439,7 +439,7 @@ Team season totals by strength (5v5, PP, SH, other, all). finishing_above_xg = G
 
 Team-game xGF from our model next to MoneyPuck's xGF for the same games.
 
-~3,510 rows
+~3,528 rows
 
 | column | type | description |
 |---|---|---|
