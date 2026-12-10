@@ -1,6 +1,6 @@
 {
   "base": {
-    "checked_at": "2026-12-08T23:13:32+00:00",
+    "checked_at": "2026-12-10T02:32:59+00:00",
     "results": [
       {
         "name": "20242025: >= 1300 completed games",
@@ -197,7 +197,7 @@
     ]
   },
   "marts": {
-    "checked_at": "2026-12-08T23:13:34+00:00",
+    "checked_at": "2026-12-10T02:33:01+00:00",
     "results": [
       {
         "name": "xG within [0, 1]",
